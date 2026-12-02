@@ -20,7 +20,6 @@ Details are in [Getting started](https://github.com/openOMSI-org/openOMSI/blob/m
 | Repository | Contents |
 | --- | --- |
 | [openOMSI](https://github.com/openOMSI-org/openOMSI) | the game and its launcher |
-| [openMapper](https://github.com/openOMSI-org/openMapper) | a simple map editor: draw roads, place objects, shape the ground, drive the map in openOMSI |
 | [openOMSI Plugins](https://github.com/openOMSI-org/openOMSI-Plugins) | the catalog of reviewed, open source Lua plugins |
 | [Development Tools](https://github.com/openOMSI-org/openOMSI-Development-Tools) | the plugin workbench: projects, API docs, the `.oop` compiler, the Rust SDK |
 | [mX](https://github.com/openOMSI-org/mX) | a bindless graphics library in Rust for Metal 3, Vulkan and Direct3D 12, with wgpu's API on top |
