@@ -1,10 +1,10 @@
-# openOMSI.org
+# openOMSI.net
 
 A from-scratch recreation of the bus simulator OMSI 2, written in Rust. It loads the existing
 OMSI 2 maps, buses, scenery and mods as they are, and needs an installed copy of OMSI 2. This
 is the only official openOMSI organization (previously `openOMSI-Project`).
 
-[Website](https://openomsi.org/) | [Download](https://openomsi.org/download/) |
+[Website](https://openomsi.net/) | [Download](https://openomsi.net/download/) |
 [Discord](https://discord.gg/openomsi)
 
 ## Install openOMSI
