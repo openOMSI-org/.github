@@ -1,7 +1,7 @@
-# Legacy website bridge
+# Secondary domain redirect
 
-This repository's Pages site binds openomsi.org and redirects browser navigation to https://openomsi.net, preserving the path, query and fragment. The main website and its existing workflow remain in openOMSI-org/openOMSI.
+openomsi.org remains the primary website, hosted by openOMSI-org/openOMSI with its existing workflow. This repository's Pages site binds openomsi.net and redirects browser visits to https://openomsi.org, preserving the path, query string and fragment. The net domain remains verified and available for new services on separately configured subdomains.
 
-This is a static browser redirect, not an HTTP 301. With JavaScript disabled a visitor gets a visible link to the new homepage. Unknown paths use GitHub Pages' custom 404 page; its initial HTTP status remains 404 before the browser redirects. API traffic is not supported by this bridge.
+This is a static browser redirect, not an HTTP 301. With JavaScript disabled visitors get a visible link to the primary homepage. Deep links initially use the custom 404 page before redirecting. API traffic must use its own service hostname and is not supported by this bridge.
 
-The old domain must continue reaching GitHub Pages through its current DNS/proxy. That infrastructure remains outside the current session's Cloudflare access. This bridge cannot override an old proxy redirect, origin host override, or DNS change. A permanent HTTP redirect at the old domain's edge remains preferable when its administrator can configure it.
+The net DNS records remain DNS only, pointing at GitHub Pages. No changes to old-domain DNS, account ownership, permissions or billing are needed. The .org Cloudflare proxy configuration remains outside the current session's access.
