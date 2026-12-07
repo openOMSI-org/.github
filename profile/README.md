@@ -20,6 +20,7 @@ Details are in [Getting started](https://github.com/openOMSI-org/openOMSI/blob/m
 | Repository | Contents |
 | --- | --- |
 | [openOMSI](https://github.com/openOMSI-org/openOMSI) | the game and its launcher |
+| [openOMSI Website](https://github.com/openOMSI-org/openOMSI-Website) | the source of [openomsi.org](https://openomsi.org/): downloads, release notes and the documentation |
 | [openOMSI Plugins](https://github.com/openOMSI-org/openOMSI-Plugins) | the catalog of reviewed, open source Lua plugins |
 | [Development Tools](https://github.com/openOMSI-org/openOMSI-Development-Tools) | the plugin workbench: projects, API docs, the `.oop` compiler, the Rust SDK |
 | [mX](https://github.com/openOMSI-org/mX) | a bindless graphics library in Rust for Metal 3, Vulkan and Direct3D 12, with wgpu's API on top |
