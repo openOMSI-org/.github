@@ -5,7 +5,7 @@ OMSI 2 maps, buses, scenery and mods as they are, and needs an installed copy of
 is the only official openOMSI organization (previously `openOMSI-Project`).
 
 [Website](https://openomsi.org/) | [Download](https://openomsi.org/download/) |
-[Discord](https://discord.gg/openomsi)
+[Discord](https://discord.gg/openomsi) | [YouTube](https://www.youtube.com/@openOMSl)
 
 ## Install openOMSI
 
