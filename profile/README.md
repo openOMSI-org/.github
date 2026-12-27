@@ -1,11 +1,20 @@
-# openOMSI.org
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/openOMSI-org/openOMSI/main/assets/logos/openomsi-wordmark-light.svg">
+    <img alt="openOMSI" src="https://raw.githubusercontent.com/openOMSI-org/openOMSI/main/assets/logos/openomsi-wordmark-dark.svg" width="420">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://openomsi.org/"><img alt="Website" src="https://img.shields.io/badge/website-openomsi.org-f47f30?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://openomsi.org/download/"><img alt="Download" src="https://img.shields.io/badge/download-latest-2ea44f?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://discord.gg/openomsi"><img alt="Discord" src="https://img.shields.io/badge/discord-join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
+  <a href="https://www.youtube.com/@openOMSl"><img alt="YouTube" src="https://img.shields.io/badge/youtube-watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+</p>
 
 A from-scratch recreation of the bus simulator OMSI 2, written in Rust. It loads the existing
 OMSI 2 maps, buses, scenery and mods as they are, and needs an installed copy of OMSI 2. This
 is the only official openOMSI organization (previously `openOMSI-Project`).
-
-[Website](https://openomsi.org/) | [Download](https://openomsi.org/download/) |
-[Discord](https://discord.gg/openomsi) | [YouTube](https://www.youtube.com/@openOMSl)
 
 ## Install openOMSI
 
